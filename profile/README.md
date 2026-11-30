@@ -1,12 +1,13 @@
-## Hi there 👋
+# Positronium Labs
 
-<!--
+Building developer tools and real-time streaming infrastructure.
 
-**Here are some ideas to get you started:**
+## Projects
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+* **Toktracker** — Tracking and analytics for tokens and real-time events. *(Add 1-line summary & link)*
+* **[relay (`relay-ts`)](https://github.com/positroniumlabs/relay-ts)** — Typed restreaming service built with TypeScript and Vue.
+
+## Connect
+
+* **Issues & Contributions:** Open an issue or PR in the respective repository.
+* **Contact:** *(Add website, Discord, or email)*
