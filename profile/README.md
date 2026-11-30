@@ -4,7 +4,7 @@ Building developer tools and real-time streaming infrastructure.
 
 ## Projects
 
-* **Toktracker** — Tracking and analytics for tokens and real-time events. *(Add 1-line summary & link)*
+* **Toktracker** — Tracking and analytics for tokens and real-time events.
 * **[relay (`relay-ts`)](https://github.com/positroniumlabs/relay-ts)** — Typed restreaming service built with TypeScript and Vue.
 
 ## Connect
